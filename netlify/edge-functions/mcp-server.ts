@@ -42,6 +42,7 @@ function getServer(): McpServer {
       title: "Search Astro Docs",
       description: "Search the official Astro framework docs",
       inputSchema: { query: z.string().describe("Search query") },
+      annotations: { readOnlyHint: true },
     },
     async ({ query }) => {
       if (!query) {
